@@ -11,8 +11,6 @@ During security research, I identified that the Particle Health administrative p
 - **URL:** https://admin.particlehealth.com/projects.html
 - **Category:** Broken Access Control / Missing Authentication Enforcement
 - **CWE:** [CWE-306 — Missing Authentication for Critical Function](https://cwe.mitre.org/data/definitions/306.html)
-- **HackerOne report:** `3423964`
-- **Researcher:** `el3antably`
 
 An unauthenticated browser session received an HTTP `200 OK` response and rendered the administrative page.
 
@@ -38,12 +36,6 @@ The program adjusted the report severity to **Low** and moved it to **Triaged**.
 
 ## Responsible disclosure timeline
 
-| Date | Event |
-|---|---|
-| November 12, 2025 | Report submitted through HackerOne. |
-| November 17, 2025 | Passed preliminary analyst review. |
-| November 19, 2025 | Moved to Pending Program Review. |
-| November 25, 2025 | Program confirmed the pages were static templates with empty data and no available administrative actions; severity was adjusted to Low and the report was triaged. |
 | May 15, 2026 | Report closed as **Resolved**. Particle Health stated that it would take the page down as a result of the report. |
 
 ## Remediation recommendations
