@@ -54,14 +54,6 @@ The program adjusted the report severity to **Low** and moved it to **Triaged**.
 - Ensure that API endpoints independently verify both authentication and authorization.
 - Add regression tests covering direct unauthenticated requests to administrative routes.
 
-## Evidence
-
-The original HackerOne submission included a screenshot demonstrating the unauthenticated page load. The screenshot is not mirrored in this repository.
-
-**HackerOne report ID:** `3423964`  
-**Researcher handle:** `el3antably`  
-**Final status:** Resolved  
-**Final severity:** Low
 
 ## Disclosure note
 
